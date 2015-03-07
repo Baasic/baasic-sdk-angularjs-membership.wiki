@@ -24,7 +24,7 @@ Parses activation route; route should be expanded with the activationToken which
 
 **Example**:
 ```js
-baasicLoginRouteService.activate.expand({activationToken: "activationToken"});               
+baasicRegisterRouteService.activate.expand({activationToken: "activationToken"});               
 ```
 
 

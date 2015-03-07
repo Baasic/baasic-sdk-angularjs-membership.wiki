@@ -13,7 +13,7 @@ Returns a promise that is resolved once the password recovery requestReset actio
 
 **Example**:
 ```js
-baasicPasswordRecoveryRouteService.requestReset({
+baasicPasswordRecoveryService.requestReset({
   challengeIdentifier : "challengeIdentifier",
   challengeResponse : "challengeResponse",
   recoverUrl : "recoverUrl",
@@ -36,7 +36,7 @@ Returns a promise that is resolved once the password reset action is completed. 
 
 **Example**:
 ```js
-baasicPasswordRecoveryRouteService.reset({
+baasicPasswordRecoveryService.reset({
   newPassword : "newPassword",
   passwordRecoveryToken : "passwordRecoveryToken"
 })

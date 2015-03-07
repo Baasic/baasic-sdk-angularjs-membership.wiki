@@ -208,7 +208,7 @@ Returns a promise that is resolved once the changePassword action has been perfo
 
 **Example**:
 ```js
-userService.changePassword("userName", {
+baasicUserService.changePassword("userName", {
   newPassword : "new password",
   sendMailNotification : false
 })
