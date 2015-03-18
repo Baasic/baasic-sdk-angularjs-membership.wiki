@@ -1,6 +1,6 @@
 # baasicLoginService
 
-
+Baasic Register Service provides an easy way to consume Baasic application registration features.
 
 
 
@@ -70,7 +70,4 @@ baasicLoginService.logout(token.access_token, token.token_type)
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Login service.
-
 

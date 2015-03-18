@@ -1,7 +1,7 @@
 **Baasic Membership Navigation**
 
+ * [Home](home)
  * [baasicMembership.moduleDefinition](baasicMembership.moduleDefinition)
- * [home.markdown](home.markdown)
 
 * services
 

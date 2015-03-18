@@ -1,6 +1,6 @@
 # baasicRoleService
 
-
+Baasic Role Service provides an easy way to consume Baasic application user role features.
 
 
 
@@ -111,7 +111,4 @@ baasicRoleService.remove(existingResource)
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Role service.
-
 

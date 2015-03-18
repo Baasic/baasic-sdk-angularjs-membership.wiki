@@ -1,6 +1,6 @@
 # baasicUserService
 
-
+Baasic User Service provides an easy way to consume Baasic User features.
 
 
 
@@ -230,7 +230,4 @@ baasicUserService.changePassword("userName", {
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** User service.
-
 

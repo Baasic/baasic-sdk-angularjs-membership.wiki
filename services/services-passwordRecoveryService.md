@@ -1,6 +1,6 @@
 # baasicPasswordRecoveryService
 
-
+Baasic PasswordRecovery Service provides an easy way to consume Baasic application password recovery features.
 
 
 
@@ -58,7 +58,4 @@ baasicPasswordRecoveryService.reset({
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Password recovery service.
-
 

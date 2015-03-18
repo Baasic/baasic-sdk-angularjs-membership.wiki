@@ -1,6 +1,6 @@
 # baasicRegisterService
 
-
+Baasic Register Service provides an easy way to consume Baasic application registration features.
 
 
 
@@ -60,7 +60,4 @@ baasicRegisterService.activate({
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Register service.
-
 
