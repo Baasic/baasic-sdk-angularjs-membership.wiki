@@ -75,9 +75,9 @@ baasicUserRouteService.changePassword.expand({userName: "<username>"});
 
 * * *
 
-*(c) 2015 Mono-Software*
+*(c) 2015 Mono*
 
-**Author:** Mono-Software
+**Author:** Mono
 
 **License:** MIT 
 

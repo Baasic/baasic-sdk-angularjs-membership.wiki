@@ -6,9 +6,20 @@ Baasic User Service provides an easy way to consume Baasic User features.
 
 * * *
 
+### baasicUserService.routeService() 
+
+Provides direct access to `baasicUserRouteService`.
+
+
+**Example**:
+```js
+baasicUserService.routeService.get.expand(expandObject);
+```
+
+
 ### baasicUserService.exists() 
 
-Returns a promise that is resolved once the exists action has been performed. The action checks the availability of a desired Username.
+Returns a promise that is resolved once the exists action has been performed. This action checks if user exists in the application.
 
 
 **Example**:
@@ -25,7 +36,7 @@ baasicUserService.exists("<userName-to-check>")
 
 ### baasicUserService.find() 
 
-Returns a promise that is resolved once the find action has been performed. Success response returns a list of user resources.
+Returns a promise that is resolved once the find action has been performed. Success response returns a list of user resources matching the given criteria.
 
 
 **Example**:
@@ -33,8 +44,8 @@ Returns a promise that is resolved once the find action has been performed. Succ
 baasicUserService.find({
   pageNumber : 1,
   pageSize : 10,
-  orderBy : "username",
-  orderDirection : "desc",
+  orderBy : "<username>",
+  orderDirection : "<desc>",
   search : "<search-phrase>"
 })
 .success(function (collection) {
@@ -48,7 +59,7 @@ baasicUserService.find({
 
 ### baasicUserService.get() 
 
-Returns a promise that is resolved once the get action has been performed. Success response returns the user resource.
+Returns a promise that is resolved once the get action has been performed. Success response returns the sepecified user resource.
 
 
 **Example**:
@@ -68,7 +79,7 @@ baasicUserService.get({
 
 ### baasicUserService.create() 
 
-Returns a promise that is resolved once the create user action has been performed. Success response returns the created user resource.
+Returns a promise that is resolved once the create user action has been performed, this action creates a new user.
 
 
 **Example**:
@@ -93,7 +104,11 @@ baasicUserService.create({
 
 ### baasicUserService.update() 
 
-Returns a promise that is resolved once the update user action has been performed.
+Returns a promise that is resolved once the update user action has been performed, this action updates a user. This function doesn't use `baasicUserRouteService` for obtaining route templates, however `update` route can be obtained from user resource (HAL enabled) objects like this:
+```
+var params = baasicApiService.removeParams(userObject);
+var uri = params["model"].links('put').href;
+```
 
 
 **Example**:
@@ -113,7 +128,11 @@ baasicUserService.update(existingResource)
 
 ### baasicUserService.remove() 
 
-Returns a promise that is resolved once the remove user action has been performed. If the action is successfully completed the user resource is permanently removed from the system.
+Returns a promise that is resolved once the remove user action has been performed. This action removes a user from the system if successfully completed. This function doesn't use `baasicUserRouteService` for obtaining route templates, however `remove` route can be obtained from user resource (HAL enabled) objects like this:
+```
+var params = baasicApiService.removeParams(userObject);
+var uri = params["model"].links('delete').href;
+```
 
 
 **Example**:
@@ -131,7 +150,11 @@ baasicUserService.remove(existingResource)
 
 ### baasicUserService.unlock() 
 
-Returns a promise that is resolved once the unlock user action has been performed. This action will unlock the user resource which was previously locked either manually or automatically by the system.
+Returns a promise that is resolved once the unlock user action has been performed. This action will unlock the user resource which was previously locked either manually or automatically by the system. This function doesn't use `baasicUserRouteService` for obtaining route templates, however `unlock` route can be obtained from user resource (HAL enabled) objects like this:
+```
+var params = baasicApiService.removeParams(userObject);
+var uri = params["model"].links('unlock').href;
+```
 
 
 **Example**:
@@ -149,7 +172,11 @@ baasicUserService.unlock(existingResource)
 
 ### baasicUserService.lock() 
 
-Returns a promise that is resolved once the lock user action has been performed. This action will lock the user resource out of the system.
+Returns a promise that is resolved once the lock user action has been performed. This action will lock the user resource out of the system. This function doesn't use `baasicUserRouteService` for obtaining route templates, however `lock` route can be obtained from user resource (HAL enabled) objects like this:
+```
+var params = baasicApiService.removeParams(userObject);
+var uri = params["model"].links('lock').href;
+```
 
 
 **Example**:
@@ -167,7 +194,11 @@ baasicUserService.lock(existingResource)
 
 ### baasicUserService.approve() 
 
-Returns a promise that is resolved once the approve user action has been performed. This action will mark the user resource as approved in the system.
+Returns a promise that is resolved once the approve user action has been performed. This action will mark the user resource as "approved" in the system. This function doesn't use `baasicUserRouteService` for obtaining route templates, however `approve` route can be obtained from user resource (HAL enabled) objects like this:
+```
+var params = baasicApiService.removeParams(userObject);
+var uri = params["model"].links('approve').href;
+```
 
 
 **Example**:
@@ -185,7 +216,11 @@ baasicUserService.lock(existingResource)
 
 ### baasicUserService.disapprove() 
 
-Returns a promise that is resolved once the disapprove user action has been performed. This action will mark the user resource as not approved in the system.
+Returns a promise that is resolved once the disapprove user action has been performed. This action will mark the user resource as "not approved" in the system. This function doesn't use `baasicUserRouteService` for obtaining route templates, however `disapprove` route can be obtained from user resource (HAL enabled) objects like this:
+```
+var params = baasicApiService.removeParams(userObject);
+var uri = params["model"].links('disapprove').href;
+```
 
 
 **Example**:
@@ -225,9 +260,9 @@ baasicUserService.changePassword("<username>", {
 
 * * *
 
-*(c) 2015 Mono-Software*
+*(c) 2015 Mono*
 
-**Author:** Mono-Software
+**Author:** Mono
 
 **License:** MIT 
 

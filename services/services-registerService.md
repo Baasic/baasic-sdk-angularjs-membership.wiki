@@ -6,9 +6,20 @@ Baasic Register Service provides an easy way to consume Baasic application regis
 
 * * *
 
+### baasicRegisterService.routeService() 
+
+Provides direct access to `baasicRegisterRouteService`.
+
+
+**Example**:
+```js
+baasicRegisterService.routeService.get.expand(expandObject);
+```
+
+
 ### baasicRegisterService.create() 
 
-Returns a promise that is resolved once the register create has been performed. Success response returns the created user resource.
+Returns a promise that is resolved once the register create has been performed. This action creates a new user, if completed successfully.
 
 
 **Example**:
@@ -20,7 +31,7 @@ baasicRegisterService.create({
   confirmPassword : "<confirm-password>",
   email : "<email>",
   password : "<password>",
-  userName : ">userName>"
+  userName : "<userName>"
 })
 .success(function (data) {
   // perform success actions here
@@ -34,7 +45,7 @@ baasicRegisterService.create({
 
 ### baasicRegisterService.activate() 
 
-Returns a promise that is resolved once the acount activation action has been performed.
+Returns a promise that is resolved once the acount activation action has been performed, this action activates a user account.
 
 
 **Example**:
@@ -55,9 +66,9 @@ baasicRegisterService.activate({
 
 * * *
 
-*(c) 2015 Mono-Software*
+*(c) 2015 Mono*
 
-**Author:** Mono-Software
+**Author:** Mono
 
 **License:** MIT 
 

@@ -6,9 +6,20 @@ Baasic PasswordRecovery Service provides an easy way to consume Baasic applicati
 
 * * *
 
+### baasicPasswordRecoveryService.routeService() 
+
+Provides direct access to `baasicPasswordRecoveryRouteService`.
+
+
+**Example**:
+```js
+baasicPasswordRecoveryService.routeService.get.expand(expandObject);
+```
+
+
 ### baasicPasswordRecoveryService.requestReset() 
 
-Returns a promise that is resolved once the password recovery requestReset action is completed. This initiates the password recovery process for the user.
+Returns a promise that is resolved once the password recovery requestReset action is completed. This action initiates the password recovery process for the user.
 
 
 **Example**:
@@ -53,9 +64,9 @@ baasicPasswordRecoveryService.reset({
 
 * * *
 
-*(c) 2015 Mono-Software*
+*(c) 2015 Mono*
 
-**Author:** Mono-Software
+**Author:** Mono
 
 **License:** MIT 
 

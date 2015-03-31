@@ -6,9 +6,20 @@ Baasic Register Service provides an easy way to consume Baasic application regis
 
 * * *
 
+### baasicLoginService.routeService() 
+
+Provides direct access to `baasicLoginRouteService`.
+
+
+**Example**:
+```js
+baasicLoginService.routeService.get.expand(expandObject);
+```
+
+
 ### baasicLoginService.login() 
 
-Returns a promise that is resolved once the login action has been performed. Success response returns the token resource.
+Returns a promise that is resolved once the login action has been performed. This action logs user into the application and success response returns the token resource.
 
 
 **Example**:
@@ -65,9 +76,9 @@ baasicLoginService.logout(token.access_token, token.token_type)
 
 * * *
 
-*(c) 2015 Mono-Software*
+*(c) 2015 Mono*
 
-**Author:** Mono-Software
+**Author:** Mono
 
 **License:** MIT 
 
