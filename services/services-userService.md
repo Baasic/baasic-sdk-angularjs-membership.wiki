@@ -13,7 +13,7 @@ Returns a promise that is resolved once the exists action has been performed. Th
 
 **Example**:
 ```js
-baasicUserService.exists("userNameToCheck")
+baasicUserService.exists("<userName-to-check>")
 .success(function (data) {
   // perform success action here
 })
@@ -35,7 +35,7 @@ baasicUserService.find({
   pageSize : 10,
   orderBy : "username",
   orderDirection : "desc",
-  search : "searchTerm"
+  search : "<search-phrase>"
 })
 .success(function (collection) {
   // perform success action here
@@ -54,8 +54,8 @@ Returns a promise that is resolved once the get action has been performed. Succe
 **Example**:
 ```js
 baasicUserService.get({
-  userName : "userName",
-  embed : "embeddedResource"
+  userName : "<userName>",
+  embed : "<embedded-resource>"
 })
 .success(function (data) {
   // perform success action here
@@ -74,13 +74,13 @@ Returns a promise that is resolved once the create user action has been performe
 **Example**:
 ```js
 baasicUserService.create({
-  confirmPassword : "password",
-  email : "email",
-  password : "password",
+  confirmPassword : "<password>",
+  email : "<email>",
+  password : "<password>",
   sendEmailNotification : true,
-  userName : "userName",
-  roles: ["role"],
-  additionalProperty: "additionalProperty"  
+  userName : "<username>",
+  roles: ["<role-name>"],
+  additionalProperty: "<additionalProperty>"  
 })
 .success(function (data) {
   // perform success action here
@@ -99,8 +99,8 @@ Returns a promise that is resolved once the update user action has been performe
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.
-existingResource.roles = ["role", "new role"];
-existingResource.email = "new email";
+existingResource.roles = ["<role-name>", "<new-role-name>"];
+existingResource.email = "<new-email>";
 baasicUserService.update(existingResource)
 .success(function (data) {
   // perform success action here
@@ -208,8 +208,8 @@ Returns a promise that is resolved once the changePassword action has been perfo
 
 **Example**:
 ```js
-baasicUserService.changePassword("userName", {
-  newPassword : "new password",
+baasicUserService.changePassword("<username>", {
+  newPassword : "<new-password>",
   sendMailNotification : false
 })
 .success(function () {

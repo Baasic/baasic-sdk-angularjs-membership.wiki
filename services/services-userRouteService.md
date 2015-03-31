@@ -13,7 +13,7 @@ Parses user exists route; URI template should be expanded with the username whos
 
 **Example**:
 ```js
-baasicUserRouteService.exists.expand({userName: "userNameToCheck"});               
+baasicUserRouteService.exists.expand({userName: "<username-to-check>"});               
 ```
 
 
@@ -24,7 +24,7 @@ Parses find user route which can be expanded with additional options. Supported 
 
 **Example**:
 ```js
-baasicUserRouteService.find.expand({searchQuery: "searchTerm"});               
+baasicUserRouteService.find.expand({searchQuery: "<search-phrase>"});               
 ```
 
 
@@ -35,7 +35,7 @@ Parses get user route which must be expanded with the userName of the previously
 
 **Example**:
 ```js
-baasicUserRouteService.get.expand({userName: "userNameToFetch"});               
+baasicUserRouteService.get.expand({userName: "<username-to-fetch>"});               
 ```
 
 
@@ -46,7 +46,7 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicUserRouteService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+baasicUserRouteService.parse("route/{?embed,fields,options}").expand({embed: "<embedded-resource>"});
 ```
 
 
@@ -68,7 +68,7 @@ Parses change password route, URI template should be expanded with the Username 
 
 **Example**:
 ```js
-baasicUserRouteService.changePassword.expand({userName: "userName"});              
+baasicUserRouteService.changePassword.expand({userName: "<username>"});              
 ```
 
 

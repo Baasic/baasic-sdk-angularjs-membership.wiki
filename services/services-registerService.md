@@ -14,13 +14,13 @@ Returns a promise that is resolved once the register create has been performed. 
 **Example**:
 ```js
 baasicRegisterService.create({
-  activationUrl : "activationUrl",
-  challengeIdentifier : "challengeIdentifier",
-  challengeResponse : "challengeResponse",
-  confirmPassword : "confirmPassword",
-  email : "email",
-  password : "password",
-  userName : "userName"
+  activationUrl : "<activation-url>",
+  challengeIdentifier : "<challenge-identifier>",
+  challengeResponse : "<challenge-response>",
+  confirmPassword : "<confirm-password>",
+  email : "<email>",
+  password : "<password>",
+  userName : ">userName>"
 })
 .success(function (data) {
   // perform success actions here
@@ -40,7 +40,7 @@ Returns a promise that is resolved once the acount activation action has been pe
 **Example**:
 ```js
 baasicRegisterService.activate({
-  activationToken : "activationToken"
+  activationToken : "<activation-token>"
 })
 .success(function (data) {
   // perform success actions here

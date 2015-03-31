@@ -1,4 +1,8 @@
-## SDK Documentation
+## Membership Module
+
+Baasic AngularJS Membership services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
+
+### SDK Documentation
 * [Baasic App. Settings SDK Documentation](../../../baasic-sdk-angularjs-app-settings/wiki)
 * [Baasic Articles SDK Documentation](../../../baasic-sdk-angularjs-articles/wiki)
 * [Baasic Core SDK Documentation](../../../baasic-sdk-angularjs-core/wiki)
@@ -7,11 +11,7 @@
 * [Baasic Security SDK Documentation](../../../baasic-sdk-angularjs-security/wiki)
 * [Baasic Value Set SDK Documentation](../../../baasic-sdk-angularjs-value-set/wiki)
 
-## Membership Module
-
-Baasic AngularJS Membership services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
-
-##### baasicUserService
+#### baasicUserService
 
 Baasic User Service provides an easy way to consume Baasic User features.
 
@@ -46,7 +46,7 @@ baasicUserService.find(options)
     });
 ```
 
-##### baasicRegisterService
+#### baasicRegisterService
 
 Baasic Register Service provides an easy way to consume Baasic application registration features.
 
@@ -56,7 +56,7 @@ Baasic Register Service provides an easy way to consume Baasic application regis
 
 `registerService` is used in the same way as the `userService`.
 
-##### baasicLoginService
+#### baasicLoginService
 
 Baasic Register Service provides an easy way to consume Baasic application registration features.
 
@@ -67,7 +67,7 @@ Baasic Register Service provides an easy way to consume Baasic application regis
 
 `baasicLoginService` is used in the same way as the `baasicUserService`.
 
-##### baasicRoleService
+#### baasicRoleService
 
 Baasic Role Service provides an easy way to consume Baasic application user role features.
 
@@ -80,7 +80,7 @@ Baasic Role Service provides an easy way to consume Baasic application user role
 
 `baasicRoleService` is used in the same way as the `baasicUserService`.
 
-##### baasicPasswordRecoveryService
+#### baasicPasswordRecoveryService
 
 Baasic PasswordRecovery Service provides an easy way to consume Baasic application password recovery features.
 
@@ -90,7 +90,7 @@ Baasic PasswordRecovery Service provides an easy way to consume Baasic applicati
 
 `baasicPasswordRecoveryService` is used in the same way as the `baasicUserService`.
 
-##### Route Services
+#### Route Services
 
 Baasic Membership Route Services (`baasicUserRouteService`, `baasicRegisterRouteService`, `baasicLoginRouteService`, `baasicRoleRouteService`, `baasicPasswordRecoveryRouteService`) provide Baasic route templates which can then be expanded to Baasic REST URI's through the [URI Template](../../../uritemplate-js) by providing it with an object that contains URI parameters. For example `baasicUserService` uses `baasicUserRouteService` to obtain a part of needed routes while the other part is obtained through HAL. Route services by convention use the same function names as their corresponding services.
 
@@ -118,5 +118,5 @@ URI templates can be expanded manually like this:
 ```javascript
 var params = { searchQuery: "myQuery", page: 4, rpp: 3 };
 var uri = baasicUserRouteService.find.expand(params);
-// uri will yield "/users/?searchQuery=myQuery&page=4&rpp=3"
+// uri will yield "/users/?searchQuery=<search-phrase>&page=4&rpp=3"
 ```

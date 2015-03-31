@@ -13,7 +13,7 @@ Parses find role route which can be expanded with additional options. Supported 
 
 **Example**:
 ```js
-baasicRoleRouteService.find.expand({searchQuery: "searchTerm"});               
+baasicRoleRouteService.find.expand({searchQuery: "<search-phrase>"});               
 ```
 
 
@@ -24,7 +24,7 @@ Parses get role route which should be expanded with the role Id. Note that the r
 
 **Example**:
 ```js
-baasicRoleRouteService.get.expand({id: "uniqueID"});               
+baasicRoleRouteService.get.expand({id: "<role-id>"});               
 ```
 
 
@@ -46,7 +46,7 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicRoleRouteService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+baasicRoleRouteService.parse("route/{?embed,fields,options}").expand({embed: "<embedded-resource>"});
 ```
 
 

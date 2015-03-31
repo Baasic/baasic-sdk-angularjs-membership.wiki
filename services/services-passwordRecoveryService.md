@@ -14,10 +14,10 @@ Returns a promise that is resolved once the password recovery requestReset actio
 **Example**:
 ```js
 baasicPasswordRecoveryService.requestReset({
-  challengeIdentifier : "challengeIdentifier",
-  challengeResponse : "challengeResponse",
-  recoverUrl : "recoverUrl",
-  userName : "userName"
+  challengeIdentifier : "<challenge-identifier>",
+  challengeResponse : "<challenge-response>",
+  recoverUrl : "<recover-url>",
+  userName : "<username>"
 })
 .success(function () {
   // perform success action here
@@ -37,8 +37,8 @@ Returns a promise that is resolved once the password reset action is completed. 
 **Example**:
 ```js
 baasicPasswordRecoveryService.reset({
-  newPassword : "newPassword",
-  passwordRecoveryToken : "passwordRecoveryToken"
+  newPassword : "<new-password>",
+  passwordRecoveryToken : "<password-recovery-token>"
 })
 .success(function () {
   // perform success action here

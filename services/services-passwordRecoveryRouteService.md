@@ -24,7 +24,7 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicPasswordRecoveryRouteService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+baasicPasswordRecoveryRouteService.parse("route/{?embed,fields,options}").expand({embed: "<embedded-resource>"});
 ```
 
 

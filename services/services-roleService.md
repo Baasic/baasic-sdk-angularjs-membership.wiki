@@ -18,7 +18,7 @@ baasicRoleService.find({
   pageSize : 10,
   orderBy : "name",
   orderDirection : "desc",
-  search : "searchTerm"
+  search : "<search-phrase>"
 })
 .success(function (collection) {
   // perform success action here
@@ -36,7 +36,7 @@ Returns a promise that is resolved once the get action has been performed. Succe
 
 **Example**:
 ```js
-baasicRoleService.get("uniqueID")
+baasicRoleService.get("<role-id>")
 .success(function (data) {
   // perform success action here
 })
@@ -54,8 +54,8 @@ Returns a promise that is resolved once the create action has been performed. Su
 **Example**:
 ```js
 baasicRoleService.create({
-  description : "role description",
-  name : "role name"
+  description : "<description>",
+  name : "<name>"
 })
 .success(function (data) {
   // perform success action here
@@ -74,7 +74,7 @@ Returns a promise that is resolved once the update role action has been performe
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.
-existingResource.name = "updated role name";
+existingResource.name = "<new-name>";
 baasicRoleService.update(existingResource)
 .success(function (data) {
   // perform success action here
