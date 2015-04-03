@@ -27,9 +27,9 @@ Returns a promise that is resolved once the find action has been performed. Succ
 baasicRoleService.find({
   pageNumber : 1,
   pageSize : 10,
-  orderBy : "<name>",
-  orderDirection : "<desc>",
-  search : "<search-phrase>"
+  orderBy : '<name>',
+  orderDirection : '<asc|desc>',
+  search : '<search-phrase>'
 })
 .success(function (collection) {
   // perform success action here
@@ -47,7 +47,7 @@ Returns a promise that is resolved once the get action has been performed. Succe
 
 **Example**:
 ```js
-baasicRoleService.get("<role-id>")
+baasicRoleService.get('<role-id>')
 .success(function (data) {
   // perform success action here
 })
@@ -65,8 +65,8 @@ Returns a promise that is resolved once the create action has been performed, th
 **Example**:
 ```js
 baasicRoleService.create({
-  description : "<description>",
-  name : "<name>"
+  description : '<description>',
+  name : '<name>'
 })
 .success(function (data) {
   // perform success action here
@@ -81,16 +81,16 @@ baasicRoleService.create({
 
 Returns a promise that is resolved once the update role action has been performed, this action updates a role. This function doesn't use `baasicRoleRouteService` for obtaining route templates, however `update` route can be obtained from role resource (HAL enabled) objects like this:
 ```
-var params = baasicApiService.removeParams(roleObject);
-var uri = params["model"].links('put').href;
+var params = baasicApiService.removeParams(role);
+var uri = params['model'].links('put').href;
 ```
 
 
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.
-existingResource.name = "<new-name>";
-baasicRoleService.update(existingResource)
+role.name = '<new-name>';
+baasicRoleService.update(role)
 .success(function (data) {
   // perform success action here
 })
@@ -104,15 +104,15 @@ baasicRoleService.update(existingResource)
 
 Returns a promise that is resolved once the remove role action has been performed. This action removes a role from the system, if completed successfully. This function doesn't use `baasicRoleRouteService` for obtaining route templates, however `remove` route can be obtained from role resource (HAL enabled) objects like this:
 ```
-var params = baasicApiService.removeParams(roleObject);
-var uri = params["model"].links('delete').href;
+var params = baasicApiService.removeParams(role);
+var uri = params['model'].links('delete').href;
 ```
 
 
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.				 
-baasicRoleService.remove(existingResource)
+baasicRoleService.remove(role)
 .success(function (data) {
   // perform success action here
 })
@@ -124,6 +124,8 @@ baasicRoleService.remove(existingResource)
 
 
 * * *
+
+
 
 *(c) 2015 Mono*
 

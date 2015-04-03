@@ -24,12 +24,14 @@ Parses activation route; route should be expanded with the activationToken which
 
 **Example**:
 ```js
-baasicRegisterRouteService.activate.expand({activationToken: "<activation-token>"});               
+baasicRegisterRouteService.activate.expand({activationToken: '<activation-token>'});               
 ```
 
 
 
 * * *
+
+
 
 *(c) 2015 Mono*
 

@@ -24,12 +24,14 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicLoginRouteService.parse("route/{?embed,fields,options}").expand({embed: "<embedded-resource>"});
+baasicLoginRouteService.parse('route/{?embed,fields,options}').expand({embed: '<embedded-resource>'});
 ```
 
 
 
 * * *
+
+
 
 *(c) 2015 Mono*
 

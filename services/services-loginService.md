@@ -25,8 +25,8 @@ Returns a promise that is resolved once the login action has been performed. Thi
 **Example**:
 ```js
 baasicLoginService.login({
-  username : "<username>",
-  password : "<password>",
+  username : '<username>',
+  password : '<password>',
   options : ['session', 'sliding']
 })
 .success(function (data) {
@@ -75,6 +75,8 @@ baasicLoginService.logout(token.access_token, token.token_type)
 
 
 * * *
+
+
 
 *(c) 2015 Mono*
 
