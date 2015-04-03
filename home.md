@@ -26,10 +26,16 @@ baasicUserService.exists(userName)
 ```
 
 ```javascript
-var options = { searchQuery: "<search-phrase>", page: 4, rpp: 3 };
+var options = { 
+    page: 1, 
+    rpp: 10, 
+    orderBy: "<username>", 
+    orderDirection: "<desc>", 
+    searchQuery: "<search-phrase>"
+};
 baasicUserService.find(options)
     .success(function(data) {
-        // data variable contains a collection of user objects that match the filtering parameters
+        // data variable contains a collection of user objects that match the search parameters
     });
 ```
 
@@ -39,15 +45,11 @@ For more information please visit [userService](services-userService) documentat
 
 Baasic Register Service provides an easy way to consume Baasic application registration features.
 
-`registerService` is used in the same way as the `userService`.
-
 For more information please visit [registerService](services-registerService) documentation.
 
 ### baasicLoginService
 
 Baasic Register Service provides an easy way to consume Baasic application registration features.
-
-`baasicLoginService` is used in the same way as the `baasicUserService`.
 
 For more information please visit [loginService](services-loginService) documentation.
 
@@ -55,19 +57,13 @@ For more information please visit [loginService](services-loginService) document
 
 Baasic Role Service provides an easy way to consume Baasic application user role features.
 
-`baasicRoleService` is used in the same way as the `baasicUserService`.
-
 For more information please visit [roleService](services-roleService) documentation.
 
 ### baasicPasswordRecoveryService
 
 Baasic PasswordRecovery Service provides an easy way to consume Baasic application password recovery features.
 
-* `requestReset` - Creates a password reset request
-* `reset` - Resets a password
-* `routeService` - Provides direct access to `baasicPasswordRecoveryRouteService`
-
-`baasicPasswordRecoveryService` is used in the same way as the `baasicUserService`.
+For more information please visit [passwordRecoveryService](services-passwordRecoveryService) documentation.
 
 ### Route Services
 
@@ -95,7 +91,7 @@ Baasic Membership Route Services (`baasicUserRouteService`, `baasicRegisterRoute
 URI templates can be expanded manually like this:
 
 ```javascript
-var params = { searchQuery: "<search-phrase>", page: 4, rpp: 3 };
+var params = { searchQuery: "<search-phrase>", page: 1, rpp: 10 };
 var uri = baasicUserRouteService.find.expand(params);
-// uri will yield "/users/?searchQuery=<search-phrase>&page=4&rpp=3"
+// uri will yield "/users/?searchQuery=<search-phrase>&page=1&rpp=10"
 ```

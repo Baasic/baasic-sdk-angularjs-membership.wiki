@@ -25,7 +25,7 @@ Returns a promise that is resolved once the login action has been performed. Thi
 **Example**:
 ```js
 baasicLoginService.login({
-  userName : "<userName>",
+  username : "<username>",
   password : "<password>",
   options : ['session', 'sliding']
 })
