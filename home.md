@@ -15,30 +15,6 @@ Baasic AngularJS Membership services and their functions can be found bellow. Fo
 
 Baasic User Service provides an easy way to consume Baasic User features.
 
-Here are a few examples on how to use the `baasicUserService`:
-
-```javascript
-var userName = "some_username";
-baasicUserService.exists(userName)
-    .success(function(data) {
-        // data variable contains a boolean value (user exists / does not exist)
-    });
-```
-
-```javascript
-var options = { 
-    page: 1, 
-    rpp: 10, 
-    orderBy: "<username>", 
-    orderDirection: "<desc>", 
-    searchQuery: "<search-phrase>"
-};
-baasicUserService.find(options)
-    .success(function(data) {
-        // data variable contains a collection of user objects that match the search parameters
-    });
-```
-
 For more information please visit [userService](services-userService) documentation.
 
 ### baasicRegisterService
@@ -64,34 +40,3 @@ For more information please visit [roleService](services-roleService) documentat
 Baasic PasswordRecovery Service provides an easy way to consume Baasic application password recovery features.
 
 For more information please visit [passwordRecoveryService](services-passwordRecoveryService) documentation.
-
-### Route Services
-
-Baasic Membership Route Services (`baasicUserRouteService`, `baasicRegisterRouteService`, `baasicLoginRouteService`, `baasicRoleRouteService`, `baasicPasswordRecoveryRouteService`) provide Baasic route templates which can then be expanded to Baasic REST URI's through the [URI Template](../../../uritemplate-js) by providing it with an object that contains URI parameters. For example `baasicUserService` uses `baasicUserRouteService` to obtain a part of needed routes while the other part is obtained through HAL. Route services by convention use the same function names as their corresponding services.
-
-* __baasicUserRouteService__
- * `exists`, `get`, `find`, `create`, `changePassword`
- * `parse` - Provides direct access to the `uriTemplateService`
-
-* __baasicRegisterRouteService__
- * `create`, `activate`
-
-* __baasicLoginRouteService__
- * `login`
- * `parse` - Provides direct access to the `uriTemplateService`
-
-* __baasicRoleRouteService__
- * `get`, `find`, `create`
- * `parse` - Provides direct access to the `uriTemplateService`
-
-* __baasicPasswordRecoveryRouteService__
- * `passwordRecovery`
- * `parse` - Provides direct access to the `uriTemplateService`
-
-URI templates can be expanded manually like this:
-
-```javascript
-var params = { searchQuery: "<search-phrase>", page: 1, rpp: 10 };
-var uri = baasicUserRouteService.find.expand(params);
-// uri will yield "/users/?searchQuery=<search-phrase>&page=1&rpp=10"
-```
