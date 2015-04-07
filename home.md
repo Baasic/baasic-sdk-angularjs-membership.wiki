@@ -13,7 +13,7 @@ Baasic AngularJS Membership services and their functions can be found bellow. Fo
 
 ### baasicUserService
 
-Baasic User Service provides an easy way to consume Baasic User features.
+Baasic User Service provides an easy way to consume Baasic user features.
 
 For more information please visit [userService](services-userService) documentation.
 
@@ -25,18 +25,18 @@ For more information please visit [registerService](services-registerService) do
 
 ### baasicLoginService
 
-Baasic Register Service provides an easy way to consume Baasic application registration features.
+Baasic Register Service provides an easy way to consume Baasic application login features.
 
 For more information please visit [loginService](services-loginService) documentation.
 
 ### baasicRoleService
 
-Baasic Role Service provides an easy way to consume Baasic application user role features.
+Baasic Role Service provides an easy way to consume Baasic application role features.
 
 For more information please visit [roleService](services-roleService) documentation.
 
 ### baasicPasswordRecoveryService
 
-Baasic PasswordRecovery Service provides an easy way to consume Baasic application password recovery features.
+Baasic PasswordRecovery Service provides an easy way to consume Baasic password recovery features.
 
 For more information please visit [passwordRecoveryService](services-passwordRecoveryService) documentation.

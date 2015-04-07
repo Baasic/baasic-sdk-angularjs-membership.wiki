@@ -59,7 +59,7 @@ baasicUserService.find({
 
 ### baasicUserService.get() 
 
-Returns a promise that is resolved once the get action has been performed. Success response returns the sepecified user resource.
+Returns a promise that is resolved once the get action has been performed. Success response returns the specified user resource.
 
 
 **Example**:
@@ -79,7 +79,7 @@ baasicUserService.get({
 
 ### baasicUserService.create() 
 
-Returns a promise that is resolved once the create user action has been performed, this action creates a new user.
+Returns a promise that is resolved once the create user action has been performed; this action creates a new user.
 
 
 **Example**:
@@ -104,7 +104,7 @@ baasicUserService.create({
 
 ### baasicUserService.update() 
 
-Returns a promise that is resolved once the update user action has been performed, this action updates a user. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicUserRouteService` route template, here is an example of how a route can be obtained from HAL enabled objects:
+Returns a promise that is resolved once the update user action has been performed; this action updates a user. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicUserRouteService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(user);
 var uri = params['model'].links('put').href;
@@ -113,7 +113,7 @@ var uri = params['model'].links('put').href;
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.
+// user is a resource previously fetched using get action.
 user.roles = ['<role-name>', '<new-role-name>'];
 user.email = '<new-email>';
 baasicUserService.update(user)
@@ -128,7 +128,7 @@ baasicUserService.update(user)
 
 ### baasicUserService.remove() 
 
-Returns a promise that is resolved once the remove user action has been performed. This action removes a user from the system if successfully completed. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicUserRouteService` route template, here is an example of how a route can be obtained from HAL enabled objects:
+Returns a promise that is resolved once the remove user action has been performed. This action will remove a user from the system if successfully completed. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicUserRouteService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(user);
 var uri = params['model'].links('delete').href;
@@ -137,7 +137,7 @@ var uri = params['model'].links('delete').href;
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.				 
+// user is a resource previously fetched using get action.				 
 baasicUserService.remove(user)
 .success(function (data) {
   // perform success action here
@@ -150,7 +150,7 @@ baasicUserService.remove(user)
 
 ### baasicUserService.unlock() 
 
-Returns a promise that is resolved once the unlock user action has been performed. This action will unlock the user resource which was previously locked either manually or automatically by the system. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicUserRouteService` route template, here is an example of how a route can be obtained from HAL enabled objects:
+Returns a promise that is resolved once the unlock user action has been performed. This action will unlock the user resource which was previously locked either manually or automatically by the system. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicUserRouteService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(user);
 var uri = params['model'].links('unlock').href;
@@ -159,7 +159,7 @@ var uri = params['model'].links('unlock').href;
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.				 
+//  user is a resource previously fetched using get action.				 
 baasicUserService.unlock(user)
 .success(function (data) {
   // perform success action here
@@ -172,7 +172,7 @@ baasicUserService.unlock(user)
 
 ### baasicUserService.lock() 
 
-Returns a promise that is resolved once the lock user action has been performed. This action will lock the user resource out of the system. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicUserRouteService` route template, here is an example of how a route can be obtained from HAL enabled objects:
+Returns a promise that is resolved once the lock user action has been performed. This action will lock the user resource out of the system. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicUserRouteService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(user);
 var uri = params['model'].links('lock').href;
@@ -181,7 +181,7 @@ var uri = params['model'].links('lock').href;
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.				 
+// user is a resource previously fetched using get action.				 
 baasicUserService.lock(user)
 .success(function (data) {
   // perform success action here
@@ -194,7 +194,7 @@ baasicUserService.lock(user)
 
 ### baasicUserService.approve() 
 
-Returns a promise that is resolved once the approve user action has been performed. This action will mark the user resource as 'approved' in the system. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicUserRouteService` route template, here is an example of how a route can be obtained from HAL enabled objects:
+Returns a promise that is resolved once the approve user action has been performed. This action will mark the user resource as 'approved' in the system. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicUserRouteService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(user);
 var uri = params['model'].links('approve').href;
@@ -203,7 +203,7 @@ var uri = params['model'].links('approve').href;
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.				 
+// user is a resource previously fetched using get action.				 
 baasicUserService.lock(user)
 .success(function (data) {
   // perform success action here
@@ -216,7 +216,7 @@ baasicUserService.lock(user)
 
 ### baasicUserService.disapprove() 
 
-Returns a promise that is resolved once the disapprove user action has been performed. This action will mark the user resource as 'not approved' in the system. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicUserRouteService` route template, here is an example of how a route can be obtained from HAL enabled objects:
+Returns a promise that is resolved once the disapprove user action has been performed. This action will mark the user resource as 'not approved' in the system. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicUserRouteService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(user);
 var uri = params['model'].links('disapprove').href;
@@ -225,7 +225,7 @@ var uri = params['model'].links('disapprove').href;
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.				 
+// user is a resource previously fetched using get action.				 
 baasicUserService.lock(user)
 .success(function (data) {
   // perform success action here
@@ -238,7 +238,9 @@ baasicUserService.lock(user)
 
 ### baasicUserService.changePassword() 
 
-Returns a promise that is resolved once the changePassword action has been performed. This action will update the user's password selection.
+Returns a promise that is resolved once the changePassword action has been performed. This action will update user's password selection.
+
+Deprecated: true
 
 
 **Example**:
@@ -259,10 +261,6 @@ baasicUserService.changePassword('<username>', {
 
 
 * * *
-
-**Notes:**
- - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about Baasic REST API end-points.
- - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*
 
