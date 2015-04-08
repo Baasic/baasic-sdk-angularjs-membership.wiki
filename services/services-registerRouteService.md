@@ -21,8 +21,6 @@ baasicRegisterRouteService.create.expand({});
 
 Parses activation route; route should be expanded with the activationToken which uniquely identifies the user account that needs to be activated.
 
-Deprecated: true
-
 
 **Example**:
 ```js
@@ -32,6 +30,11 @@ baasicRegisterRouteService.activate.expand({activationToken: '<activation-token>
 
 
 * * *
+
+**Notes:**
+ - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about available Baasic REST API end-points.
+ - [URI Template](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;uritemplate-js) syntax enables expanding the Baasic route templates to Baasic REST URIs providing it with an object that contains URI parameters.
+ - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*
 

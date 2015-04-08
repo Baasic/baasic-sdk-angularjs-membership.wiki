@@ -240,8 +240,6 @@ baasicUserService.lock(user)
 
 Returns a promise that is resolved once the changePassword action has been performed. This action will update user's password selection.
 
-Deprecated: true
-
 
 **Example**:
 ```js
@@ -261,6 +259,10 @@ baasicUserService.changePassword('<username>', {
 
 
 * * *
+
+**Notes:**
+ - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about available Baasic REST API end-points.
+ - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*
 
