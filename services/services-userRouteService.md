@@ -13,18 +13,22 @@ Parses user exists route; URI template should be expanded with the username whos
 
 **Example**:
 ```js
-baasicUserRouteService.exists.expand({username: '<username>'});               
+baasicUserRouteService.exists.expand(
+	{username: '<username>'}
+);               
 ```
 
 
 ### baasicUserRouteService.find() 
 
-Parses find user route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing resource properties using the phrase or query search.- `page` - A value used to set the page offset, i.e. to retrieve certain resource subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the role property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
+Parses find user route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing user properties using the phrase or BQL (Baasic Query Language) search.- `page` - A value used to set the page number, i.e. to retrieve certain user subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the user property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
 
 
 **Example**:
 ```js
-baasicUserRouteService.find.expand({searchQuery: '<search-phrase>'});               
+baasicUserRouteService.find.expand(
+	{searchQuery: '<search-phrase>'}
+);               
 ```
 
 
@@ -35,7 +39,9 @@ Parses get user route which must be expanded with the username of the previously
 
 **Example**:
 ```js
-baasicUserRouteService.get.expand({username: '<username>'});               
+baasicUserRouteService.get.expand(
+	{username: '<username>'}
+);               
 ```
 
 
@@ -46,7 +52,11 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicUserRouteService.parse('<route>/{?embed,fields,options}').expand({embed: '<embedded-resource>'});
+baasicUserRouteService.parse(
+	'<route>/{?embed,fields,options}'
+).expand(
+	{embed: '<embedded-resource>'}
+);
 ```
 
 
@@ -68,7 +78,9 @@ Parses change password route, URI template should be expanded with the username 
 
 **Example**:
 ```js
-baasicUserRouteService.changePassword.expand({username: '<username>'});              
+baasicUserRouteService.changePassword.expand(
+	{username: '<username>'}
+);              
 ```
 
 

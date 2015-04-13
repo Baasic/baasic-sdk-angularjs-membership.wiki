@@ -1,21 +1,10 @@
 # baasicRegisterService
 
-Baasic Register Service provides an easy way to consume Baasic application registration features. In order to obtain a needed routes `baasicRegisterService` uses `baasicRegisterRouteService`.
+Baasic Register Service provides an easy way to consume Baasic Application Registration REST API end-points. In order to obtain a needed routes `baasicRegisterService` uses `baasicRegisterRouteService`.
 
 
 
 * * *
-
-### baasicRegisterService.routeService() 
-
-Provides direct access to `baasicRegisterRouteService`.
-
-
-**Example**:
-```js
-baasicRegisterService.routeService.get.expand(expandObject);
-```
-
 
 ### baasicRegisterService.create() 
 
@@ -60,6 +49,17 @@ baasicRegisterService.activate({
   // perform error handling here
 })
 .finally (function () {});
+```
+
+
+### baasicRegisterService.routeService() 
+
+Provides direct access to `baasicRegisterRouteService`.
+
+
+**Example**:
+```js
+baasicRegisterService.routeService.get.expand(expandObject);
 ```
 
 

@@ -19,12 +19,14 @@ baasicRegisterRouteService.create.expand({});
 
 ### baasicRegisterRouteService.activate() 
 
-Parses activation route; route should be expanded with the activationToken which uniquely identifies the user account that needs to be activated.
+Parses activation route; route should be expanded with the `activationToken` which uniquely identifies the user account that needs to be activated.
 
 
 **Example**:
 ```js
-baasicRegisterRouteService.activate.expand({activationToken: '<activation-token>'});               
+baasicRegisterRouteService.activate.expand(
+	{activationToken: '<activation-token>'}
+);               
 ```
 
 

@@ -1,21 +1,10 @@
 # baasicRoleService
 
-Baasic Role Service provides an easy way to consume Baasic application user role features. In order to obtain a needed routes `baasicRoleService` uses `baasicRoleRouteService`.
+Baasic Role Service provides an easy way to consume Baasic Role REST API end-points. In order to obtain a needed routes `baasicRoleService` uses `baasicRoleRouteService`.
 
 
 
 * * *
-
-### baasicRoleService.routeService() 
-
-Provides direct access to `baasicRoleRouteService`.
-
-
-**Example**:
-```js
-baasicRoleService.routeService.get.expand(expandObject);
-```
-
 
 ### baasicRoleService.find() 
 
@@ -27,7 +16,7 @@ Returns a promise that is resolved once the find action has been performed. Succ
 baasicRoleService.find({
   pageNumber : 1,
   pageSize : 10,
-  orderBy : '<name>',
+  orderBy : '<field>',
   orderDirection : '<asc|desc>',
   search : '<search-phrase>'
 })
@@ -119,6 +108,17 @@ baasicRoleService.remove(role)
 .error(function (response, status, headers, config) {
   // perform error handling here
 });		
+```
+
+
+### baasicRoleService.routeService() 
+
+Provides direct access to `baasicRoleRouteService`.
+
+
+**Example**:
+```js
+baasicRoleService.routeService.get.expand(expandObject);
 ```
 
 

@@ -1,21 +1,10 @@
 # baasicPasswordRecoveryService
 
-Baasic Password Recovery Service provides an easy way to consume Baasic application password recovery features. In order to obtain a needed routes `baasicPasswordRecoveryService` uses `baasicPasswordRecoveryRouteService`.
+Baasic Password Recovery Service provides an easy way to consume Baasic Password Recovery REST API end-points. In order to obtain a needed routes `baasicPasswordRecoveryService` uses `baasicPasswordRecoveryRouteService`.
 
 
 
 * * *
-
-### baasicPasswordRecoveryService.routeService() 
-
-Provides direct access to `baasicPasswordRecoveryRouteService`.
-
-
-**Example**:
-```js
-baasicPasswordRecoveryService.routeService.get.expand(expandObject);
-```
-
 
 ### baasicPasswordRecoveryService.requestReset() 
 
@@ -58,6 +47,17 @@ baasicPasswordRecoveryService.reset({
   // perform error handling here
 })
 .finally (function () {});				
+```
+
+
+### baasicPasswordRecoveryService.routeService() 
+
+Provides direct access to `baasicPasswordRecoveryRouteService`.
+
+
+**Example**:
+```js
+baasicPasswordRecoveryService.routeService.get.expand(expandObject);
 ```
 
 

@@ -8,12 +8,14 @@ Baasic Role Route Service provides Baasic route templates which can be expanded 
 
 ### baasicRoleRouteService.find() 
 
-Parses find role route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing resource properties using the phrase or query search.- `page` - A value used to set the page offset, i.e. to retrieve certain resource subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the role property to sort the result collection by.
+Parses find role route which can be expanded with additional options. Supported items are: - `searchQuery` - A string value used to identify role resources using the phrase search.- `page` - A value used to set the page number, i.e. to retrieve certain role subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the role property to sort the result collection by.
 
 
 **Example**:
 ```js
-baasicRoleRouteService.find.expand({searchQuery: '<search-phrase>'});               
+baasicRoleRouteService.find.expand(
+	{searchQuery: '<search-phrase>'}
+);               
 ```
 
 
@@ -24,7 +26,9 @@ Parses get role route which should be expanded with the role Id. Note that the r
 
 **Example**:
 ```js
-baasicRoleRouteService.get.expand({id: '<role-id>'});               
+baasicRoleRouteService.get.expand(
+	{id: '<role-id>'}
+);               
 ```
 
 
@@ -46,7 +50,11 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicRoleRouteService.parse('<route>/{?embed,fields,options}').expand({embed: '<embedded-resource>'});
+baasicRoleRouteService.parse(
+	'<route>/{?embed,fields,options}'
+).expand(
+	{embed: '<embedded-resource>'}
+);
 ```
 
 

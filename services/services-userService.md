@@ -1,21 +1,10 @@
 # baasicUserService
 
-Baasic User Service provides an easy way to consume Baasic User features. In order to obtain a needed routes `baasicUserService` uses `baasicUserRouteService`.
+Baasic User Service provides an easy way to consume Baasic User REST API end-points. In order to obtain a needed routes `baasicUserService` uses `baasicUserRouteService`.
 
 
 
 * * *
-
-### baasicUserService.routeService() 
-
-Provides direct access to `baasicUserRouteService`.
-
-
-**Example**:
-```js
-baasicUserService.routeService.get.expand(expandObject);
-```
-
 
 ### baasicUserService.exists() 
 
@@ -44,7 +33,7 @@ Returns a promise that is resolved once the find action has been performed. Succ
 baasicUserService.find({
   pageNumber : 1,
   pageSize : 10,
-  orderBy : '<username>',
+  orderBy : '<field>',
   orderDirection : '<asc|desc>',
   search : '<search-phrase>'
 })
@@ -254,6 +243,17 @@ baasicUserService.changePassword('<username>', {
   // perform error handling here
 })
 .finally (function () {});
+```
+
+
+### baasicUserService.routeService() 
+
+Provides direct access to `baasicUserRouteService`.
+
+
+**Example**:
+```js
+baasicUserService.routeService.get.expand(expandObject);
 ```
 
 

@@ -13,7 +13,9 @@ Parses login route which can be expanded with additional options. Supported item
 
 **Example**:
 ```js
-baasicLoginRouteService.login.expand({options: 'sliding'});               
+baasicLoginRouteService.login.expand(
+	{options: 'sliding'}
+);               
 ```
 
 
@@ -24,7 +26,11 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicLoginRouteService.parse('<route>/{?embed,fields,options}').expand({embed: '<embedded-resource>'});
+baasicLoginRouteService.parse(
+	'<route>/{?embed,fields,options}'
+).expand(
+	{embed: '<embedded-resource>'}
+);
 ```
 
 
