@@ -34,6 +34,33 @@ baasicLoginRouteService.parse(
 ```
 
 
+### baasicLoginRouteService.social.get() 
+
+Parses get social login route which can be expanded with additional items. Supported items are:- `provider` - Provider name or Id for which the login URL should be generated.- `returnUrl` - Redirect Uri for the provider which will be used when the user is redirected back to the application.
+
+
+**Example**:
+```js
+baasicUserRouteService.social.get.expand({
+  provider : '<provider>',
+  returnUrl: '<returnUrl>'
+});            
+```
+
+
+### baasicLoginRouteService.social.get() 
+
+Parses post social login route which can be expanded with additional items. Supported items are:- `provider` - Provider name or Id being used to login with.
+
+
+**Example**:
+```js
+baasicUserRouteService.social.post.expand({
+  provider : '<provider>'
+});            
+```
+
+
 
 * * *
 
@@ -42,9 +69,9 @@ baasicLoginRouteService.parse(
  - [URI Template](https://github.com/Baasic/uritemplate-js) syntax enables expanding the Baasic route templates to Baasic REST URIs providing it with an object that contains URI parameters.
  - All end-point objects are transformed by the associated route service.
 
-*(c) 2015 Mono*
 
-**Author:** Mono
 
-**License:** MIT 
+
+
+
 

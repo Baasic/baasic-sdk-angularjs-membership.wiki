@@ -45,21 +45,6 @@ baasicUserRouteService.get.expand(
 ```
 
 
-### baasicUserRouteService.parse() 
-
-Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/rfc6570) specifications. For more information please visit the project [GitHub](https://github.com/Baasic/uritemplate-js) page.
-
-
-**Example**:
-```js
-baasicUserRouteService.parse(
-	'<route>/{?embed,fields,options}'
-).expand(
-	{embed: '<embedded-resource>'}
-);
-```
-
-
 ### baasicUserRouteService.create() 
 
 Parses create user route, this URI template does not expose any additional options.
@@ -84,6 +69,48 @@ baasicUserRouteService.changePassword.expand(
 ```
 
 
+### baasicUserRouteService.parse() 
+
+Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/rfc6570) specifications. For more information please visit the project [GitHub](https://github.com/Baasic/uritemplate-js) page.
+
+
+**Example**:
+```js
+baasicUserRouteService.parse(
+	'<route>/{?embed,fields,options}'
+).expand(
+	{embed: '<embedded-resource>'}
+);
+```
+
+
+### baasicUserRouteService.social.get() 
+
+Parses get social login route, URI template should be expanded with the username of the user resource whose social login connections should be retrieved.
+
+
+**Example**:
+```js
+baasicUserRouteService.social.get.expand({
+  username : '<username>'
+});            
+```
+
+
+### baasicUserRouteService.social.remove() 
+
+Parses remove social login route which can be expanded with additional items. Supported items are:- `username` - A username which uniquely identifies an application user whose social login connection needs to be removed.- `provider` - Provider from which to disconnect the login resource from.
+
+
+**Example**:
+```js
+baasicUserRouteService.social.remove.expand({
+  username : '<username>',
+  provider : '<provider>'
+});          
+```
+
+
 
 * * *
 
@@ -92,9 +119,9 @@ baasicUserRouteService.changePassword.expand(
  - [URI Template](https://github.com/Baasic/uritemplate-js) syntax enables expanding the Baasic route templates to Baasic REST URIs providing it with an object that contains URI parameters.
  - All end-point objects are transformed by the associated route service.
 
-*(c) 2015 Mono*
 
-**Author:** Mono
 
-**License:** MIT 
+
+
+
 

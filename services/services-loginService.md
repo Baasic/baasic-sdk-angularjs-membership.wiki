@@ -73,6 +73,60 @@ baasicLoginService.routeService.get.expand(expandObject);
 ```
 
 
+### baasicLoginService.social.get() 
+
+Returns a promise that is resolved once the get action has been performed. Success response returns a resolved social login provider Url.
+
+
+**Example**:
+```js
+baasicLoginService.social.get('<provider>', '<returnUrl>')
+.success(function (collection) {
+  // perform success action here
+})
+.error(function (response, status, headers, config) {
+  // perform error handling here
+});
+```
+
+
+### baasicLoginService.social.get() 
+
+Returns a promise that is resolved once the post action has been performed. This action logs user into the application and success response returns the token resource.
+
+
+**Example**:
+```js
+var postData = {
+  email : '<email>',
+  code::'<code>',
+  activationUrl : '<activationUrl>',
+  oAuthToken : '<oAuthToken>',
+  oAuthVerifier : '<oAuthVerifier>',
+  password : '<password>',
+  returnUrl : '<returnUrl>'
+};                    
+baasicLoginService.social.post('<provider>', postData)
+.success(function (collection) {
+  // perform success action here
+})
+.error(function (response, status, headers, config) {
+  // perform error handling here
+});
+```
+
+
+### baasicLoginService.social.parseResponse() 
+
+Parses social provider response parameters.
+
+
+**Example**:
+```js
+baasicLoginService.social.parseResponse('<provider>');
+```
+
+
 
 * * *
 
@@ -80,9 +134,9 @@ baasicLoginService.routeService.get.expand(expandObject);
  - Refer to the [REST API documentation](https://github.com/Baasic/baasic-rest-api/wiki) for detailed information about available Baasic REST API end-points.
  - All end-point objects are transformed by the associated route service.
 
-*(c) 2015 Mono*
 
-**Author:** Mono
 
-**License:** MIT 
+
+
+
 
