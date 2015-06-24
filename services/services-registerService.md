@@ -34,7 +34,7 @@ baasicRegisterService.create({
 
 ### baasicRegisterService.activate() 
 
-Returns a promise that is resolved once the account activation action has been performed; this action activates a user account.
+Returns a promise that is resolved once the account activation action has been performed; this action activates a user account and success response returns the token resource.
 
 
 **Example**:
