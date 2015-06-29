@@ -1,7 +1,6 @@
 **Baasic Membership Navigation**
 
  * [Home](home)
- * [_Footer](_Footer)
  * [baasicMembership.moduleDefinition](baasicMembership.moduleDefinition)
 
 * services

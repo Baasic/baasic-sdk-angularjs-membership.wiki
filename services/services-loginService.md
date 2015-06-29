@@ -99,7 +99,7 @@ Returns a promise that is resolved once the post action has been performed. This
 ```js
 var postData = {
   email : '<email>',
-  code::'<code>',
+  code:'<code>',
   activationUrl : '<activationUrl>',
   oAuthToken : '<oAuthToken>',
   oAuthVerifier : '<oAuthVerifier>',
