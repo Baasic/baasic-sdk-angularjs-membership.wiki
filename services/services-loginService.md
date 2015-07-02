@@ -90,7 +90,7 @@ baasicLoginService.social.get('<provider>', '<returnUrl>')
 ```
 
 
-### baasicLoginService.social.get() 
+### baasicLoginService.social.post() 
 
 Returns a promise that is resolved once the post action has been performed. This action logs user into the application and success response returns the token resource.
 
