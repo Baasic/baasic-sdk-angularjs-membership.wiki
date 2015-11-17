@@ -257,14 +257,14 @@ baasicUserService.routeService.get.expand(expandObject);
 ```
 
 
-### baasicUserService.social.get() 
+### baasicUserService.socialLogin.get() 
 
 Returns a promise that is resolved once the get action has been performed. Success response returns a list user resource connected social login providers.
 
 
 **Example**:
 ```js
-baasicUserService.social.get('<username>')
+baasicUserService.socialLogin.get('<username>')
 .success(function (collection) {
   // perform success action here
 })
@@ -274,14 +274,14 @@ baasicUserService.social.get('<username>')
 ```
 
 
-### baasicUserService.social.remove() 
+### baasicUserService.socialLogin.remove() 
 
 Returns a promise that is resolved once the remove action has been performed. This action removes the user resource social login connection from the specified provider.
 
 
 **Example**:
 ```js
-baasicUserService.social.remove('<username>', '<provider>')
+baasicUserService.socialLogin.remove('<username>', '<provider>')
 .success(function (collection) {
   // perform success action here
 })

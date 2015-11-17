@@ -84,27 +84,27 @@ baasicUserRouteService.parse(
 ```
 
 
-### baasicUserRouteService.social.get() 
+### baasicUserRouteService.socialLogin.get() 
 
 Parses get social login route, URI template should be expanded with the username of the user resource whose social login connections should be retrieved.
 
 
 **Example**:
 ```js
-baasicUserRouteService.social.get.expand({
+baasicUserRouteService.socialLogin.get.expand({
   username : '<username>'
 });            
 ```
 
 
-### baasicUserRouteService.social.remove() 
+### baasicUserRouteService.socialLogin.remove() 
 
 Parses remove social login route which can be expanded with additional items. Supported items are:- `username` - A username which uniquely identifies an application user whose social login connection needs to be removed.- `provider` - Provider from which to disconnect the login resource from.
 
 
 **Example**:
 ```js
-baasicUserRouteService.social.remove.expand({
+baasicUserRouteService.socialLogin.remove.expand({
   username : '<username>',
   provider : '<provider>'
 });          
