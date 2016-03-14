@@ -1,6 +1,6 @@
 # baasicPasswordRecoveryService
 
-Baasic Password Recovery Service provides an easy way to consume Baasic Password Recovery REST API end-points. In order to obtain a needed routes `baasicPasswordRecoveryService` uses `baasicPasswordRecoveryRouteService`.
+Baasic Password Recovery Service provides an easy way to consume Baasic Password Recovery REST API end-points. In order to obtain needed routes `baasicPasswordRecoveryService` uses `baasicPasswordRecoveryRouteService`.
 
 
 
