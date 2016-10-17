@@ -127,6 +127,12 @@ baasicLoginService.social.parseResponse('<provider>');
 ```
 
 
+### baasicLoginService.&lt;anonymous&gt;~transformData() 
+
+Returns url encoded form data.
+
+
+
 
 * * *
 
